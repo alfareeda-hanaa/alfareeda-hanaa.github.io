@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لعبة الوحدة ٦ — ليه بنحب القصص؟ | الفريدة | هناء ثروت</title>
+<meta name="description" content="لعبة على الوحدة السادسة — تالتة إعدادي — من ملزمة الفريدة: مفردات وقراءة وحوار وكلام غير مباشر.">
+<meta name="theme-color" content="#12233f">
+<style>
+:root{--navy:#12233f;--gold:#f3d489;--gold2:#b0862c;--ink:#1b2740;--muted:#8a7f6d;--line:rgba(37,31,33,.12);--ok:#1f7a4d;--bad:#b23a3a}
+*{box-sizing:border-box}
+body{margin:0;background:#fdfcfb;color:#251f21;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Geeza Pro",sans-serif;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+@media(min-width:768px){.wrap{padding:24px 28px 56px}}
+.hero{display:flex;flex-direction:column;gap:4px;padding:18px 20px;border-radius:18px;background:linear-gradient(135deg,#12233f 0%,#1c3a63 60%,#234b7a 100%);color:#f7e6bd}
+.hero-mark{font-size:24px;font-weight:700;color:var(--gold);line-height:1.2}
+.hero-name{font-size:12.5px;color:#e8ddc6}
+.hero-sub{font-size:11px;letter-spacing:.16em;color:#cbb98c}
+h1{font-size:22px;line-height:1.4;margin:22px 0 6px;color:var(--ink)}
+@media(min-width:768px){h1{font-size:27px}}
+.fact{color:var(--gold2);font-size:13.5px;font-weight:600;margin:0 0 12px}
+.intro{font-size:14.5px;line-height:1.9;color:#4b4650;margin:0 0 16px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px;color:#6f6a75;margin:6px 0 8px}
+.track{height:9px;border-radius:99px;background:#eee9e2;overflow:hidden;margin-bottom:16px}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#b0862c,#f3d489);transition:width .25s}
+.panel{background:#fff;border:1px solid rgba(37,31,33,.1);border-radius:16px;padding:16px}
+.passage{background:#f7f4ef;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.85;color:#3b3742;text-align:left;direction:ltr;margin-bottom:14px}
+.qtext{font-size:16px;line-height:1.9;color:var(--ink);white-space:pre-line;margin:0 0 14px;text-align:left;direction:ltr}
+.qhint{font-size:12.5px;color:var(--muted);margin:0 0 10px}
+.opts{display:flex;flex-direction:column;gap:9px}
+.opt{appearance:none;font:inherit;text-align:left;direction:ltr;font-size:14.5px;line-height:1.6;padding:13px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer;min-height:48px}
+.opt:hover{border-color:#d9cfae;background:#fffdf7}
+.opt.ok{border-color:var(--ok);background:#eef8f2;color:#14532d;font-weight:600}
+.opt.bad{border-color:var(--bad);background:#fdeeee;color:#7f1d1d}
+.opt:disabled{cursor:default;opacity:.95}
+.chips{display:flex;flex-wrap:wrap;gap:9px;direction:ltr}
+.chip{appearance:none;font:inherit;font-size:14.5px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;min-height:44px}
+.chip.ok{border-color:var(--ok);background:#eef8f2;color:#14532d;font-weight:600}
+.chip.bad{border-color:var(--bad);background:#fdeeee;color:#7f1d1d}
+.tf{display:flex;gap:10px}
+.tf .opt{flex:1;text-align:center;direction:rtl;font-weight:600}
+.fb{margin-top:14px;border-radius:12px;padding:12px 14px;font-size:13.5px;line-height:1.85;display:none}
+.fb.show{display:block}
+.fb.good{background:#eef8f2;border:1px solid #b9e0c9;color:#14532d}
+.fb.wrong{background:#fdf0f0;border:1px solid #f0c2c2;color:#7f1d1d}
+.fb b{display:block;margin-bottom:4px}
+.btn{appearance:none;font:inherit;font-size:15px;font-weight:600;padding:13px 22px;border-radius:12px;border:0;background:var(--navy);color:#fff;cursor:pointer;min-height:48px;margin-top:16px;width:100%}
+.btn.gold{background:linear-gradient(135deg,#b0862c,#d9b767);color:#231c0c}
+.btn.ghost{background:#fff;border:1px solid var(--line);color:var(--navy);font-weight:600}
+.center{text-align:center}
+.big{font-size:44px;font-weight:700;color:var(--gold2);line-height:1.1;margin:6px 0}
+.band{font-size:15px;color:var(--ink);margin:8px 0 4px;font-weight:600}
+.sub{font-size:13.5px;color:#6f6a75;line-height:1.85}
+.hearts{display:inline-flex;gap:4px;align-items:center}
+.heart{width:11px;height:11px;border-radius:50%;background:#e6e0d6;display:inline-block}
+.heart.on{background:#b23a3a}
+footer{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+a.back{display:inline-block;margin-top:20px;font-size:13.5px;color:var(--navy);text-decoration:none;padding:8px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero"><span class="hero-mark">الفريدة</span><span class="hero-name">هناء ثروت · إنجليزي المرحلة الإعدادية</span><span class="hero-sub">PREP 3 · UNIT 6</span></div>
+<h1>لعبة الوحدة ٦: ليه بنحب القصص؟</h1>
+<p class="fact">٢٠ سؤال · تالتة إعدادي · الترم الأول</p>
+<p class="intro">كل الأسئلة من ملزمة الوحدة السادسة بتاعتك: المفردات، وقطعة القراءة، والحوار، والكلام غير المباشر. اختار الإجابة الصح، وكل غلطة بتشيل قلب من التلاتة.</p>
+<div id="game"></div>
+<a class="back" href="/">→ المتجر</a>
+<footer>الفريدة | هناء ثروت — 01015334648</footer>
+</div>
+<script>
+const QS = [{"t": "chips", "q": "A fable is a short story that teaches a ______ .", "chips": ["empathy", "moral", "conflict", "debate", "various"], "a": "moral", "note": "moral = العبرة أو الحكمة اللي القصة بتعلّمها."}, {"t": "chips", "q": "Every good story has a problem, or a ______ .", "chips": ["empathy", "moral", "conflict", "debate", "various"], "a": "conflict", "note": "conflict = الصراع أو المشكلة اللي بتحصل في القصة."}, {"t": "chips", "q": "Reading stories helps us feel ______ for other people.", "chips": ["empathy", "moral", "conflict", "debate", "various"], "a": "empathy", "note": "empathy = إنك تحس بمشاعر غيرك وتتفهّم موقفه."}, {"t": "chips", "q": "Stories show us ______ cultures and ways of life.", "chips": ["empathy", "moral", "conflict", "debate", "various"], "a": "various", "note": "various = متنوّع وكتير ومختلف."}, {"t": "chips", "q": "Ali stayed calm during the class ______ .", "chips": ["empathy", "moral", "conflict", "debate", "various"], "a": "debate", "note": "debate = المناظرة أو النقاش اللي كل واحد بيعرض فيه رأيه."}, {"t": "mcq", "passage": "Stories shape our thinking. When we read a story, we enter the minds of different characters and see how they respond to difficult situations. In this way, we can explore emotional or social problems without living them. Stories also introduce us to various points of view, so we learn that a problem can have more than one solution. They spark our imagination and help us remember lessons better.", "q": "Stories help us to ______ .", "opts": ["forget lessons", "understand other points of view", "stop thinking"], "a": 1, "note": "الفقرة بتقول إن القصص بتعرّفنا على وجهات نظر مختلفة، يعني بنفهم رأي غيرنا."}, {"t": "mcq", "passage": "Stories shape our thinking. When we read a story, we enter the minds of different characters and see how they respond to difficult situations. In this way, we can explore emotional or social problems without living them. Stories also introduce us to various points of view, so we learn that a problem can have more than one solution. They spark our imagination and help us remember lessons better.", "q": "The word \"spark\" in the passage means ______ .", "opts": ["stop", "hide", "start / wake up"], "a": 2, "note": "spark = تشعل أو توقّد، يعني بتشغّل خيالنا."}, {"t": "mcq", "passage": "Stories shape our thinking. When we read a story, we enter the minds of different characters and see how they respond to difficult situations. In this way, we can explore emotional or social problems without living them. Stories also introduce us to various points of view, so we learn that a problem can have more than one solution. They spark our imagination and help us remember lessons better.", "q": "What do we see when we enter the minds of characters?", "opts": ["We see how they respond to difficult situations.", "We see their clothes and their houses.", "We see the end of the story first."], "a": 0, "note": "الإجابة من نص الفقرة: بنشوف إزاي الشخصيات بتتعامل مع المواقف الصعبة."}, {"t": "mcq", "passage": "Stories shape our thinking. When we read a story, we enter the minds of different characters and see how they respond to difficult situations. In this way, we can explore emotional or social problems without living them. Stories also introduce us to various points of view, so we learn that a problem can have more than one solution. They spark our imagination and help us remember lessons better.", "q": "Why do we remember lessons better in a story?", "opts": ["Because stories are short.", "Because stories spark our imagination.", "Because stories have no problems."], "a": 1, "note": "لأن القصص بتشغّل خيالنا، وده بيخلّي الدرس يفضل في دماغنا."}, {"t": "tf", "passage": "Stories shape our thinking. When we read a story, we enter the minds of different characters and see how they respond to difficult situations. In this way, we can explore emotional or social problems without living them. Stories also introduce us to various points of view, so we learn that a problem can have more than one solution. They spark our imagination and help us remember lessons better.", "q": "We must live a problem to understand it.", "a": false, "note": "غلط — الفقرة بتقول بنستكشف المشاكل من غير ما نعيشها."}, {"t": "tf", "passage": "Stories shape our thinking. When we read a story, we enter the minds of different characters and see how they respond to difficult situations. In this way, we can explore emotional or social problems without living them. Stories also introduce us to various points of view, so we learn that a problem can have more than one solution. They spark our imagination and help us remember lessons better.", "q": "A problem can have more than one solution.", "a": true, "note": "صح — \"a problem can have more than one solution\"."}, {"t": "chips", "q": "Omar: Why were you so calm during the debate yesterday?\nAli: Because I read a story about staying ______ instead of shouting.", "chips": ["calm", "tried", "understand", "learned"], "a": "calm", "note": "calm = هادي. وممكن كمان respectful لو الطالب كتبها، بس \"هادي\" هي الأنسب هنا."}, {"t": "chips", "q": "Omar: What was the story about?\nAli: It was about a boy who ______ to win an argument by listening to others.", "chips": ["calm", "tried", "understand", "learned"], "a": "tried", "note": "tried = حاول. وأي فعل ماضي مناسب زي managed أو learned مقبول كمان."}, {"t": "chips", "q": "Omar: That's interesting! I want to read it too.\nAli: Sure. Stories help us to ______ people's points of view.", "chips": ["calm", "tried", "understand", "learned"], "a": "understand", "note": "understand = نفهم. وممكن كمان see أو respect."}, {"t": "chips", "q": "Omar: I ______ that stories are not only fun!", "chips": ["calm", "tried", "understand", "learned"], "a": "learned", "note": "learned = اتعلّمت / عرفت. وممكن realised أو know."}, {"t": "mcq", "q": "Sara said, \"I love reading stories.\"\n→ Sara said that ______ .", "opts": ["she loved reading stories", "she loves reading stories", "I loved reading stories"], "a": 0, "note": "بننزّل الزمن: love ← loved، والضمير I ← she."}, {"t": "mcq", "q": "Ali said, \"I will visit my grandmother tomorrow.\"\n→ Ali said that ______ .", "opts": ["he will visit his grandmother tomorrow", "he would visit his grandmother the following day", "he would visit his grandmother yesterday"], "a": 1, "note": "will ← would، و tomorrow ← the following day (أو the next day)."}, {"t": "mcq", "q": "Nour said, \"I am reading a fable now.\"\n→ Nour said that ______ .", "opts": ["she is reading a fable now", "she was reading a fable now", "she was reading a fable then"], "a": 2, "note": "am reading ← was reading، و now ← then (أو at that time)."}, {"t": "mcq", "q": "The teacher said to us, \"You can write a story today.\"\n→ The teacher told us that ______ .", "opts": ["we can write a story today", "we could write a story that day", "they could write a story that day"], "a": 1, "note": "can ← could، you ← we، و today ← that day."}, {"t": "mcq", "q": "Omar said, \"We played a story game yesterday.\"\n→ Omar said that ______ .", "opts": ["they had played a story game the day before", "we played a story game yesterday", "they had played a story game tomorrow"], "a": 0, "note": "played ← had played، we ← they، و yesterday ← the day before (أو the previous day)."}];
+const TOTAL = QS.length;
+const ar = n => String(n).replace(/[0-9]/g, d => '٠١٢٣٤٥٦٧٨٩'[+d]);
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+let i=0, score=0, hearts=3, streak=0, best=0, answered=false;
+const $ = id => document.getElementById(id);
+function heartHtml(){ let h=''; for(let k=0;k<3;k++) h += '<span class="heart' + (k<hearts?' on':'') + '"></span>'; return h; }
+
+function screenIntro(){
+  $('game').innerHTML = '<div class="panel center">'
+    + '<p class="big" style="font-size:30px;letter-spacing:6px;color:#b0862c">◆ ◆ ◆</p>'
+    + '<p class="band">٢٠ سؤال من ملزمة الوحدة ٦</p>'
+    + '<p class="sub">مفردات · قراءة · حوار · كلام غير مباشر<br>عندك ٣ قلوب. كل غلطة بتشيل قلب، وكل ٣ إجابات صح ورا بعض بتولّع النار 🔥</p>'
+    + '<button class="btn gold" onclick="start()">ابدأ اللعب</button></div>';
+}
+
+function start(){ i=0; score=0; hearts=3; streak=0; best=0; answered=false; render(); }
+
+function render(){
+  if(i >= TOTAL) return finish();
+  const q = QS[i];
+  let h = '<div class="bar"><span>سؤال ' + ar(i+1) + ' من ' + ar(TOTAL) + '</span><span class="hearts">' + '❤️'.repeat(hearts) + '🤍'.repeat(3-hearts) + '</span><span>النقط: ' + ar(score) + (streak>1 ? ' · سلسلة '+ar(streak) : '') + '</span></div>'
+        + '<div class="track"><div class="fill" style="width:' + Math.round(i/TOTAL*100) + '%"></div></div>'
+        + '<div class="panel">';
+  if(q.passage) h += '<div class="passage">' + esc(q.passage) + '</div>';
+  if(q.t === 'chips') h += '<p class="qhint">اختار الكلمة الصح من الصندوق</p>';
+  h += '<p class="qtext">' + esc(q.q) + '</p>';
+  if(q.t === 'chips'){
+    h += '<div class="chips">' + q.chips.map(c => '<button class="chip" data-v="'+esc(c)+'" onclick="pickChip(this)">'+esc(c)+'</button>').join('') + '</div>';
+  } else if(q.t === 'mcq'){
+    h += '<div class="opts">' + q.opts.map((o,k) => '<button class="opt" data-k="'+k+'" onclick="pickOpt(this)">'+esc(o)+'</button>').join('') + '</div>';
+  } else if(q.t === 'tf'){
+    h += '<div class="tf"><button class="opt" data-k="1" onclick="pickOpt(this)">True</button><button class="opt" data-k="0" onclick="pickOpt(this)">False</button></div>';
+  }
+  h += '<div class="fb" id="fb"></div><div id="nextBox"></div></div>';
+  $('game').innerHTML = h;
+  answered = false;
+}
+
+function good(el, right){
+  el.classList.add(right ? 'ok' : 'bad');
+}
+
+function grade(correct, chosenEl){
+  if(answered) return;
+  answered = true;
+  const q = QS[i];
+  // reveal right answer
+  if(q.t === 'chips'){
+    document.querySelectorAll('.chip').forEach(b => { b.disabled = true; if(b.dataset.v === q.a) b.classList.add('ok'); });
+  } else if(q.t === 'mcq'){
+    document.querySelectorAll('.opt').forEach(b => { b.disabled = true; if(+b.dataset.k === q.a) b.classList.add('ok'); });
+  } else {
+    document.querySelectorAll('.opt').forEach(b => { b.disabled = true; const k = b.dataset.k === '1'; if(k === q.a) b.classList.add('ok'); });
+  }
+  if(!correct && chosenEl) chosenEl.classList.add('bad');
+
+  let msg;
+  if(correct){
+    score++; streak++; if(streak > best) best = streak;
+    msg = '<div class="fb show good"><b>صح ✅' + (streak >= 3 ? ' · سلسلة نار' : '') + '</b>' + (q.note||'') + '</div>';
+  } else {
+    streak = 0; hearts--;
+    const right = q.t === 'chips' ? q.a : (q.t === 'mcq' ? q.opts[q.a] : (q.a ? 'True' : 'False'));
+    msg = '<div class="fb show wrong"><b>الإجابة الصح: ' + esc(right) + '</b>' + (q.note||'') + '</div>';
+  }
+  $('fb').outerHTML = msg;
+  if(hearts <= 0){
+    $('nextBox').innerHTML = '<button class="btn" onclick="finish()">شوف النتيجة</button>';
+  } else {
+    $('nextBox').innerHTML = '<button class="btn" onclick="next()">' + (i+1===TOTAL ? 'النتيجة' : 'السؤال اللي بعده') + '</button>';
+  }
+}
+
+function pickChip(el){ grade(el.dataset.v === QS[i].a, el); }
+function pickOpt(el){
+  const q = QS[i];
+  let correct;
+  if(q.t === 'mcq') correct = (+el.dataset.k === q.a);
+  else correct = ((el.dataset.k === '1') === q.a);
+  grade(correct, el);
+}
+function next(){ i++; render(); }
+
+function finish(){
+  const pct = Math.round(score / TOTAL * 100);
+  let band, emo;
+  if(pct >= 90){ band = 'ممتاز! إنت جاهز للامتحان'; emo='★'; }
+  else if(pct >= 75){ band = 'حلو أوي — راجع الأخطاء وهتوصل للدرجة النهائية'; emo='◆'; }
+  else if(pct >= 50){ band = 'تمام، بس محتاج مراجعة كمان مرة'; emo='◆'; }
+  else { band = 'متقلقش — ارجع لملزمة الوحدة ٦ والعب تاني'; emo='◇'; }
+  $('game').innerHTML = '<div class="panel center">'
+    + '<p class="big">' + emo + '</p>'
+    + '<p class="big">' + ar(score) + ' من ' + ar(TOTAL) + '</p>'
+    + '<p class="band">' + band + '</p>'
+    + '<p class="sub">أعلى سلسلة صح ورا بعض: ' + ar(best) + '</p>'
+    + '<button class="btn gold" onclick="start()">العب تاني</button>'
+    + '<a class="btn ghost" style="display:block;text-align:center;text-decoration:none;line-height:1.6" href="/">ارجع للمتجر</a>'
+    + '</div>';
+}
+window.start = start; window.next = next; window.finish = finish; window.pickChip = pickChip; window.pickOpt = pickOpt;
+screenIntro();
+</script>
+</body>
+</html>
